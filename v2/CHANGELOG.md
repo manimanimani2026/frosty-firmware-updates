@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.1.11 (2026-12-19)
+
+Sweep low: a new Louvre choice in Heat. The vane moves back and forth between Down and a tilt you pick (Settings › General › Sweep low: 1, 2 or 3; starts at 2), one position at a time with a 10 s rest at each, silently. Outside Heat it uses the unit's full Sweep, and it starts again when you go back to Heat. The schedule can set it on Heat entries.
+
 ## 2.1.10 (2026-11-25)
 
 Internal cleanup: the firmware is now built from separate parts (Frosty, the heat pump driver, the board) so other brands can be added. Nothing should behave differently from 2.1.9.
