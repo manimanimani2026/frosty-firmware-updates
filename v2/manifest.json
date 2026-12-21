@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.1.11",
+  "version": "2.1.12",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "frosty-v2-2.1.11.factory.bin",
+          "path": "frosty-v2-2.1.12.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "frosty-v2-2.1.11.ota.bin",
-        "md5": "769c3c9ce3e7275581c8f3e5d8df74bf",
-        "summary": "Sweep low: a new Louvre choice in Heat. The vane moves back and forth between Down and a tilt you pick (Settings \u203a General \u203a Sweep low: 1, 2 or 3; starts at 2), one position at a time with a 10 s rest at each, silently. Outside Heat it uses the unit's full Sweep, and it starts again when you go back to Heat. The schedule can set it on Heat entries.",
+        "path": "frosty-v2-2.1.12.ota.bin",
+        "md5": "6e36f15fb132f91a75b294deed991336",
+        "summary": "Sweep low is switched off: the unit keeps its vane angle through a power cut, so stepping the vane would likely wear its memory chip. The button, its setting and the schedule choice are hidden; if Sweep low was chosen, the unit uses its normal Sweep instead.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }
