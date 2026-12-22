@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.1.12",
+  "version": "2.1.13",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.1.12.factory.bin",
+          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.1.13.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.1.12.ota.bin",
-        "md5": "6e36f15fb132f91a75b294deed991336",
-        "summary": "Sweep low is switched off: the unit keeps its vane angle through a power cut, so stepping the vane would likely wear its memory chip. The button, its setting and the schedule choice are hidden; if Sweep low was chosen, the unit uses its normal Sweep instead.",
+        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.1.13.ota.bin",
+        "md5": "9a2546777bcc7adc1aa1a09e04ce713a",
+        "summary": "Defrost log: while heating, the bridge checks every 30 s whether the unit is defrosting. On the bridge's diagnosis page: Defrosting (on during a defrost), Defrost Log (the last 20, e.g. \"14:32 defrost 6m 20s \u00b7 after 48m heating\") and Defrosts Today.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }

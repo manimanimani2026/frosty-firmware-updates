@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.1.13 (2026-12-22)
+
+Defrost log: while heating, the bridge checks every 30 s whether the unit is defrosting. On the bridge's diagnosis page: Defrosting (on during a defrost), Defrost Log (the last 20, e.g. "14:32 defrost 6m 20s · after 48m heating") and Defrosts Today.
+
 ## 2.1.12 (2026-12-21)
 
 Sweep low is switched off: the unit keeps its vane angle through a power cut, so stepping the vane would likely wear its memory chip. The button, its setting and the schedule choice are hidden; if Sweep low was chosen, the unit uses its normal Sweep instead.
