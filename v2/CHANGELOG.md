@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.1.14 (2026-12-22)
+
+Defrosts in the Logs card: each defrost appears between the hold and schedule lines (blue, with a snowflake), "running" while it lasts, with its length and the heating time before it. The count beside Logs adds the day's defrosts.
+
 ## 2.1.13 (2026-12-22)
 
 Defrost log: while heating, the bridge checks every 30 s whether the unit is defrosting. On the bridge's diagnosis page: Defrosting (on during a defrost), Defrost Log (the last 20, e.g. "14:32 defrost 6m 20s · after 48m heating") and Defrosts Today.
