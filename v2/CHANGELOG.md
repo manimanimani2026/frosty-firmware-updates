@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.1.15 (2026-12-22)
+
+Power reads right: the bridge now decodes the unit's power figure as binary, as this unit sends it. Power showed about a quarter of the real draw (around 650 W while the unit drew about 2.6 kW); Frosty's Power, Heating indicator and cost estimate now get the real number.
+
 ## 2.1.14 (2026-12-22)
 
 Defrosts in the Logs card: each defrost appears between the hold and schedule lines (blue, with a snowflake), "running" while it lasts, with its length and the heating time before it. The count beside Logs adds the day's defrosts.
