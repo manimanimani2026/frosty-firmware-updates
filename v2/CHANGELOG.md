@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.3.4 (2026-12-23)
+
+Used today was about ten times too high: the bridge read the unit's energy counter in tenths of a kWh instead of hundredths. Today's figure is corrected through the update and carries on. Also since 2.3.2: the round dial is back, and in the Home Screen app the tab bar sits at the bottom of the screen on every tab.
+
 ## 2.3.3 (2026-12-23)
 
 The round dial is back, in Cards and Tabs. In the Home Screen app, the tab bar now sits at the bottom of the screen on every tab instead of floating up with a dark strip under it.

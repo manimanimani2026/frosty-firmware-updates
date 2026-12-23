@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.3.3",
+  "version": "2.3.4",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.3.factory.bin",
+          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.4.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.3.ota.bin",
-        "md5": "862275ff89f33b4276fff942a75c9f26",
-        "summary": "The round dial is back, in Cards and Tabs. In the Home Screen app, the tab bar now sits at the bottom of the screen on every tab instead of floating up with a dark strip under it.",
+        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.4.ota.bin",
+        "md5": "676d5399949a3dad80329a3590131b77",
+        "summary": "Used today was about ten times too high: the bridge read the unit's energy counter in tenths of a kWh instead of hundredths. Today's figure is corrected through the update and carries on. Also since 2.3.2: the round dial is back, and in the Home Screen app the tab bar sits at the bottom of the screen on every tab.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }
