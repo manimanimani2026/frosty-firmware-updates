@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.3.3 (2026-12-23)
+
+The round dial is back, in Cards and Tabs. In the Home Screen app, the tab bar now sits at the bottom of the screen on every tab instead of floating up with a dark strip under it.
+
 ## 2.3.2 (2026-12-23)
 
 Tabs: the bottom bar now stays in the same place on every tab, and the Controls tab is one compact card like in Cards. Eco only shows in Cool, the one mode the unit accepts it in. The status chips beside the room name show a dot and a word again (Connected, Room sensor). Metrics drops the lifetime kWh tile.
