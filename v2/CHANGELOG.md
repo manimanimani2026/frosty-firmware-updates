@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.3.2 (2026-12-23)
+
+Tabs: the bottom bar now stays in the same place on every tab, and the Controls tab is one compact card like in Cards. Eco only shows in Cool, the one mode the unit accepts it in. The status chips beside the room name show a dot and a word again (Connected, Room sensor). Metrics drops the lifetime kWh tile.
+
 ## 2.3.1 (2026-12-23)
 
 New Layout setting under Settings › General: Cards (one page of folding cards) or Tabs (the bar along the bottom with Controls, Comfort, Schedule, Metrics and Settings, each tab laid out as its own page). It switches at once, and each phone keeps its own choice.

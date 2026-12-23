@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.3.1",
+  "version": "2.3.2",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.1.factory.bin",
+          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.2.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.1.ota.bin",
-        "md5": "4e35c78e5011b093411b5680adb32c68",
-        "summary": "New Layout setting under Settings \u203a General: Cards (one page of folding cards) or Tabs (the bar along the bottom with Controls, Comfort, Schedule, Metrics and Settings, each tab laid out as its own page). It switches at once, and each phone keeps its own choice.",
+        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.2.ota.bin",
+        "md5": "54f9e74a42989baf25ea453bd6043b62",
+        "summary": "Tabs: the bottom bar now stays in the same place on every tab, and the Controls tab is one compact card like in Cards. Eco only shows in Cool, the one mode the unit accepts it in. The status chips beside the room name show a dot and a word again (Connected, Room sensor). Metrics drops the lifetime kWh tile.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }
