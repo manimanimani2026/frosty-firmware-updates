@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.3.0 (2026-12-23)
+
+Back to one page of cards, without tabs: Controls, Comfort hold, Schedule, Metrics, Settings, then Logs last. Tap a card's title to open or close it; Frosty remembers which cards you keep open. Kept: the big setpoint number, the status chips beside the room name, schedule days, and the unit's readings in their own Metrics card (energy, coils, fan, compressor, defrosts).
+
 ## 2.2.2 (2026-12-23)
 
 Each tab is laid out as its own page: the tab's name once as the title, small headings above each group, and each group its own rounded list. The Connected and Room sensor status moved beside the room name as two small chips. They stay grey while all is well and turn amber or red with a word when something is wrong; tap one for details.
