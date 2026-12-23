@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.2.0 (2026-12-23)
+
+Frosty in tabs: Controls, Comfort, Schedule, Metrics and Settings, on a bar at the bottom. New Metrics tab: energy used today and since install, efficiency, the indoor and outdoor coil temperatures, the indoor fan, compressor speed and defrosts, with the logs below. "Follow Me" is now "Room sensor", and Settings' sensor row is now "Bluetooth sensor".
+
 ## 2.1.15 (2026-12-22)
 
 Power reads right: the bridge now decodes the unit's power figure as binary, as this unit sends it. Power showed about a quarter of the real draw (around 650 W while the unit drew about 2.6 kW); Frosty's Power, Heating indicator and cost estimate now get the real number.
