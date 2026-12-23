@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.3.1 (2026-12-23)
+
+New Layout setting under Settings › General: Cards (one page of folding cards) or Tabs (the bar along the bottom with Controls, Comfort, Schedule, Metrics and Settings, each tab laid out as its own page). It switches at once, and each phone keeps its own choice.
+
 ## 2.3.0 (2026-12-23)
 
 Back to one page of cards, without tabs: Controls, Comfort hold, Schedule, Metrics, Settings, then Logs last. Tap a card's title to open or close it; Frosty remembers which cards you keep open. Kept: the big setpoint number, the status chips beside the room name, schedule days, and the unit's readings in their own Metrics card (energy, coils, fan, compressor, defrosts).
