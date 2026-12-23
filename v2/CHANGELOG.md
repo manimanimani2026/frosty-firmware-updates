@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.2.2 (2026-12-23)
+
+Each tab is laid out as its own page: the tab's name once as the title, small headings above each group, and each group its own rounded list. The Connected and Room sensor status moved beside the room name as two small chips. They stay grey while all is well and turn amber or red with a word when something is wrong; tap one for details.
+
 ## 2.2.1 (2026-12-23)
 
 Schedule by day of week: each time can run on chosen days, and the Schedule tab groups times by days (Every day, Weekdays, Weekends, then any other mix). Existing times keep running every day. The round dial is replaced by a big setpoint number with − and + beside it. The tab bar is now docked at the very bottom, so nothing shows below or behind it.

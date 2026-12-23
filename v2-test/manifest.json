@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.2.1",
+  "version": "2.2.2",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.2.1.factory.bin",
+          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.2.2.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.2.1.ota.bin",
-        "md5": "bfe18a6b863820fea9fdb83c09dda5c0",
-        "summary": "Schedule by day of week: each time can run on chosen days, and the Schedule tab groups times by days (Every day, Weekdays, Weekends, then any other mix). Existing times keep running every day. The round dial is replaced by a big setpoint number with \u2212 and + beside it. The tab bar is now docked at the very bottom, so nothing shows below or behind it.",
+        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.2.2.ota.bin",
+        "md5": "ae07d97f7df7de1a8aea38d7f85a1f03",
+        "summary": "Each tab is laid out as its own page: the tab's name once as the title, small headings above each group, and each group its own rounded list. The Connected and Room sensor status moved beside the room name as two small chips. They stay grey while all is well and turn amber or red with a word when something is wrong; tap one for details.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }
