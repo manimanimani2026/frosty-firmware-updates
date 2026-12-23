@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.2.1 (2026-12-23)
+
+Schedule by day of week: each time can run on chosen days, and the Schedule tab groups times by days (Every day, Weekdays, Weekends, then any other mix). Existing times keep running every day. The round dial is replaced by a big setpoint number with − and + beside it. The tab bar is now docked at the very bottom, so nothing shows below or behind it.
+
 ## 2.2.0 (2026-12-23)
 
 Frosty in tabs: Controls, Comfort, Schedule, Metrics and Settings, on a bar at the bottom. New Metrics tab: energy used today and since install, efficiency, the indoor and outdoor coil temperatures, the indoor fan, compressor speed and defrosts, with the logs below. "Follow Me" is now "Room sensor", and Settings' sensor row is now "Bluetooth sensor".
