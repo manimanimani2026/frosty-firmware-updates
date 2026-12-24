@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.3.4",
+  "version": "2.3.5",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.4.factory.bin",
+          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.5.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.4.ota.bin",
-        "md5": "676d5399949a3dad80329a3590131b77",
-        "summary": "Used today was about ten times too high: the bridge read the unit's energy counter in tenths of a kWh instead of hundredths. Today's figure is corrected through the update and carries on. Also since 2.3.2: the round dial is back, and in the Home Screen app the tab bar sits at the bottom of the screen on every tab.",
+        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.5.ota.bin",
+        "md5": "bb8cc5ef704e2b112e810d51b0a2fabb",
+        "summary": "Comfort hold: new Quiet fan speed \"Whisper\" (1%), quieter than Silent. Used only during quiet holds; the bridge refuses 1% at any other time and puts the normal fan back within seconds if the unit is ever at 1% outside a quiet hold.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }

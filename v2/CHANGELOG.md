@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.3.5 (2026-12-24)
+
+Comfort hold: new Quiet fan speed "Whisper" (1%), quieter than Silent. Used only during quiet holds; the bridge refuses 1% at any other time and puts the normal fan back within seconds if the unit is ever at 1% outside a quiet hold.
+
 ## 2.3.4 (2026-12-23)
 
 Used today was about ten times too high: the bridge read the unit's energy counter in tenths of a kWh instead of hundredths. Today's figure is corrected through the update and carries on. Also since 2.3.2: the round dial is back, and in the Home Screen app the tab bar sits at the bottom of the screen on every tab.
