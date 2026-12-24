@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.6.factory.bin",
+          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.7.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.6.ota.bin",
-        "md5": "786f1df77c7ae621e079a818de043a58",
-        "summary": "Controls: during a Whisper quiet hold, the Fan row shows \"Whisper\" with no button lit (it showed Auto).",
+        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.7.ota.bin",
+        "md5": "286518fb1a84487d1787ea37272e9b90",
+        "summary": "Schedule: new \"Quiet hold on / off\" entries switch Comfort hold between Quiet fan (Whisper) and Stay in Heat at set times, e.g. quiet after 8 pm.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }
