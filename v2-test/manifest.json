@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.3.5",
+  "version": "2.3.6",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.5.factory.bin",
+          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.6.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.5.ota.bin",
-        "md5": "bb8cc5ef704e2b112e810d51b0a2fabb",
-        "summary": "Comfort hold: new Quiet fan speed \"Whisper\" (1%), quieter than Silent. Used only during quiet holds; the bridge refuses 1% at any other time and puts the normal fan back within seconds if the unit is ever at 1% outside a quiet hold.",
+        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.6.ota.bin",
+        "md5": "786f1df77c7ae621e079a818de043a58",
+        "summary": "Controls: during a Whisper quiet hold, the Fan row shows \"Whisper\" with no button lit (it showed Auto).",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }

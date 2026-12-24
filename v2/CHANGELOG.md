@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.3.6 (2026-12-24)
+
+Controls: during a Whisper quiet hold, the Fan row shows "Whisper" with no button lit (it showed Auto).
+
 ## 2.3.5 (2026-12-24)
 
 Comfort hold: new Quiet fan speed "Whisper" (1%), quieter than Silent. Used only during quiet holds; the bridge refuses 1% at any other time and puts the normal fan back within seconds if the unit is ever at 1% outside a quiet hold.
