@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.3.8 (2026-12-26)
+
+Schedule: entries now simply turn Comfort hold on or off (e.g. on at 8 pm, off at 11 pm). Quiet holds always use Whisper; the Quiet fan speed choice is gone.
+
 ## 2.3.7 (2026-12-24)
 
 Schedule: new "Quiet hold on / off" entries switch Comfort hold between Quiet fan (Whisper) and Stay in Heat at set times, e.g. quiet after 8 pm.

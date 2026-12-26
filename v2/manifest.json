@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.3.7",
+  "version": "2.3.8",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "frosty-v2-2.3.7.factory.bin",
+          "path": "frosty-v2-2.3.8.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "frosty-v2-2.3.7.ota.bin",
-        "md5": "286518fb1a84487d1787ea37272e9b90",
-        "summary": "Schedule: new \"Quiet hold on / off\" entries switch Comfort hold between Quiet fan (Whisper) and Stay in Heat at set times, e.g. quiet after 8 pm.",
+        "path": "frosty-v2-2.3.8.ota.bin",
+        "md5": "8219eb3ab531db8392cad3db87788b9a",
+        "summary": "Schedule: entries now simply turn Comfort hold on or off (e.g. on at 8 pm, off at 11 pm). Quiet holds always use Whisper; the Quiet fan speed choice is gone.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }
