@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.4.1 (2026-12-27)
+
+New Learning card (was Heat loss): Start learning for 3, 5 or 7 nights. While learning, a scheduled Off runs as Fan at Whisper with the vane level, so the unit keeps reading the outdoor temperature; every other schedule entry runs as usual and Off by hand still turns it off. While the unit is off it gives no outdoor temperature, so those hours are logged without one and don't count.
+
 ## 2.4.0 (2026-12-27)
 
 New Heat loss card: the bridge logs each hour (room, outdoor, energy) for 8 days, and Frosty shows how much heat the house loses per degree (W/°C and BTU/h·°F), how much heat it takes to warm it 1° (kWh/°C and BTU/°F), and a CSV download.

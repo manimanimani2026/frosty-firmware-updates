@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.4.0",
+  "version": "2.4.1",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "frosty-v2-2.4.0.factory.bin",
+          "path": "frosty-v2-2.4.1.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "frosty-v2-2.4.0.ota.bin",
-        "md5": "c5a71384e8f1159d4eed837948130d03",
-        "summary": "New Heat loss card: the bridge logs each hour (room, outdoor, energy) for 8 days, and Frosty shows how much heat the house loses per degree (W/\u00b0C and BTU/h\u00b7\u00b0F), how much heat it takes to warm it 1\u00b0 (kWh/\u00b0C and BTU/\u00b0F), and a CSV download.",
+        "path": "frosty-v2-2.4.1.ota.bin",
+        "md5": "30b97bac876a1e88dca18fdfffb70279",
+        "summary": "New Learning card (was Heat loss): Start learning for 3, 5 or 7 nights. While learning, a scheduled Off runs as Fan at Whisper with the vane level, so the unit keeps reading the outdoor temperature; every other schedule entry runs as usual and Off by hand still turns it off. While the unit is off it gives no outdoor temperature, so those hours are logged without one and don't count.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }
