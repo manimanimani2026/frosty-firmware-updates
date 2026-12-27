@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.4.1",
+  "version": "2.4.2",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "frosty-v2-2.4.1.factory.bin",
+          "path": "frosty-v2-2.4.2.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "frosty-v2-2.4.1.ota.bin",
-        "md5": "30b97bac876a1e88dca18fdfffb70279",
-        "summary": "New Learning card (was Heat loss): Start learning for 3, 5 or 7 nights. While learning, a scheduled Off runs as Fan at Whisper with the vane level, so the unit keeps reading the outdoor temperature; every other schedule entry runs as usual and Off by hand still turns it off. While the unit is off it gives no outdoor temperature, so those hours are logged without one and don't count.",
+        "path": "frosty-v2-2.4.2.ota.bin",
+        "md5": "611e40ce28fe453e07db20859360a589",
+        "summary": "Learning card: Thermal mass now has its own heading, number (kWh per \u00b0C and BTU per \u00b0F) and plot of the heat-off hours, with the line it predicts. Heat loss gets its own heading, and the long explanation is replaced by one line under each plot.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }

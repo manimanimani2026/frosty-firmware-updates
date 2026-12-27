@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.4.2 (2026-12-27)
+
+Learning card: Thermal mass now has its own heading, number (kWh per °C and BTU per °F) and plot of the heat-off hours, with the line it predicts. Heat loss gets its own heading, and the long explanation is replaced by one line under each plot.
+
 ## 2.4.1 (2026-12-27)
 
 New Learning card (was Heat loss): Start learning for 3, 5 or 7 nights. While learning, a scheduled Off runs as Fan at Whisper with the vane level, so the unit keeps reading the outdoor temperature; every other schedule entry runs as usual and Off by hand still turns it off. While the unit is off it gives no outdoor temperature, so those hours are logged without one and don't count.
