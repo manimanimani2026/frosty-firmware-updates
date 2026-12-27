@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.3.8",
+  "version": "2.4.0",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.8.factory.bin",
+          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.4.0.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.3.8.ota.bin",
-        "md5": "8219eb3ab531db8392cad3db87788b9a",
-        "summary": "Schedule: entries now simply turn Comfort hold on or off (e.g. on at 8 pm, off at 11 pm). Quiet holds always use Whisper; the Quiet fan speed choice is gone.",
+        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.4.0.ota.bin",
+        "md5": "c5a71384e8f1159d4eed837948130d03",
+        "summary": "New Heat loss card: the bridge logs each hour (room, outdoor, energy) for 8 days, and Frosty shows how much heat the house loses per degree (W/\u00b0C and BTU/h\u00b7\u00b0F), how much heat it takes to warm it 1\u00b0 (kWh/\u00b0C and BTU/\u00b0F), and a CSV download.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }

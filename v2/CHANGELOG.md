@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.4.0 (2026-12-27)
+
+New Heat loss card: the bridge logs each hour (room, outdoor, energy) for 8 days, and Frosty shows how much heat the house loses per degree (W/°C and BTU/h·°F), how much heat it takes to warm it 1° (kWh/°C and BTU/°F), and a CSV download.
+
 ## 2.3.8 (2026-12-26)
 
 Schedule: entries now simply turn Comfort hold on or off (e.g. on at 8 pm, off at 11 pm). Quiet holds always use Whisper; the Quiet fan speed choice is gone.
