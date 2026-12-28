@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.4.5",
+  "version": "2.4.6",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.4.5.factory.bin",
+          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.4.6.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.4.5.ota.bin",
-        "md5": "9be213efbd517ebbec2ca8de272b7a6b",
-        "summary": "Efficiency: the COP estimate now follows the unit's power, using the NEEP listing's min, rated and max figures, so slow running (about 4.7 at 800 W) is no longer counted at the flat-out efficiency (2.9). The heat delivered and the heat loss on the Learning card rise to match.",
+        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.4.6.ota.bin",
+        "md5": "33e9ff3660e4adccdb6711e418936b11",
+        "summary": "Heat loss: the bridge now works out the heat delivered every 10 seconds, at that moment's power, so hours where the unit sped up or slowed down (boosts, warm-ups) are no longer overstated. Hours logged before this update keep the hourly estimate. The CSV says which way each hour was worked out.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }

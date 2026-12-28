@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.4.6 (2026-12-28)
+
+Heat loss: the bridge now works out the heat delivered every 10 seconds, at that moment's power, so hours where the unit sped up or slowed down (boosts, warm-ups) are no longer overstated. Hours logged before this update keep the hourly estimate. The CSV says which way each hour was worked out.
+
 ## 2.4.5 (2026-12-28)
 
 Efficiency: the COP estimate now follows the unit's power, using the NEEP listing's min, rated and max figures, so slow running (about 4.7 at 800 W) is no longer counted at the flat-out efficiency (2.9). The heat delivered and the heat loss on the Learning card rise to match.
