@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.4.5 (2026-12-28)
+
+Efficiency: the COP estimate now follows the unit's power, using the NEEP listing's min, rated and max figures, so slow running (about 4.7 at 800 W) is no longer counted at the flat-out efficiency (2.9). The heat delivered and the heat loss on the Learning card rise to match.
+
 ## 2.4.4 (2026-12-28)
 
 Learning: on a Learning night the vane stays parked at Top and the fan goes to Whisper, and the Logs show when an Off by hand pauses it. Heat loss counts heating hours where the room stayed within 0.5° (was 0.3°), and quiet-hold hours with the compressor off are no longer counted as heating.
