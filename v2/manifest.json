@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.4.2",
+  "version": "2.4.3",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "frosty-v2-2.4.2.factory.bin",
+          "path": "frosty-v2-2.4.3.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "frosty-v2-2.4.2.ota.bin",
-        "md5": "611e40ce28fe453e07db20859360a589",
-        "summary": "Learning card: Thermal mass now has its own heading, number (kWh per \u00b0C and BTU per \u00b0F) and plot of the heat-off hours, with the line it predicts. Heat loss gets its own heading, and the long explanation is replaced by one line under each plot.",
+        "path": "frosty-v2-2.4.3.ota.bin",
+        "md5": "a4e0c9d1d1a0e31cc2cfdbfe56d6bfd1",
+        "summary": "Logs: holds and defrosts now show the last 24 hours, survive an update's restart, and the counts match the list. Schedule entries that changed nothing are left out, and \"Tight Hold off\" now reads \"Comfort hold off\". Saved to flash only when the bridge restarts on purpose.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }

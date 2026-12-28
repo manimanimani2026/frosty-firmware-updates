@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.4.3 (2026-12-28)
+
+Logs: holds and defrosts now show the last 24 hours, survive an update's restart, and the counts match the list. Schedule entries that changed nothing are left out, and "Tight Hold off" now reads "Comfort hold off". Saved to flash only when the bridge restarts on purpose.
+
 ## 2.4.2 (2026-12-27)
 
 Learning card: Thermal mass now has its own heading, number (kWh per °C and BTU per °F) and plot of the heat-off hours, with the line it predicts. Heat loss gets its own heading, and the long explanation is replaced by one line under each plot.
