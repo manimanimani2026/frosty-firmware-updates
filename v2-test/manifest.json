@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.4.3",
+  "version": "2.4.4",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.4.3.factory.bin",
+          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.4.4.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.4.3.ota.bin",
-        "md5": "a4e0c9d1d1a0e31cc2cfdbfe56d6bfd1",
-        "summary": "Logs: holds and defrosts now show the last 24 hours, survive an update's restart, and the counts match the list. Schedule entries that changed nothing are left out, and \"Tight Hold off\" now reads \"Comfort hold off\". Saved to flash only when the bridge restarts on purpose.",
+        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.4.4.ota.bin",
+        "md5": "25e6490f78b0898e6cb8e9739d61b4ac",
+        "summary": "Learning: on a Learning night the vane stays parked at Top and the fan goes to Whisper, and the Logs show when an Off by hand pauses it. Heat loss counts heating hours where the room stayed within 0.5\u00b0 (was 0.3\u00b0), and quiet-hold hours with the compressor off are no longer counted as heating.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }

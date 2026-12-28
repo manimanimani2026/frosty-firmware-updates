@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.4.4 (2026-12-28)
+
+Learning: on a Learning night the vane stays parked at Top and the fan goes to Whisper, and the Logs show when an Off by hand pauses it. Heat loss counts heating hours where the room stayed within 0.5° (was 0.3°), and quiet-hold hours with the compressor off are no longer counted as heating.
+
 ## 2.4.3 (2026-12-28)
 
 Logs: holds and defrosts now show the last 24 hours, survive an update's restart, and the counts match the list. Schedule entries that changed nothing are left out, and "Tight Hold off" now reads "Comfort hold off". Saved to flash only when the bridge restarts on purpose.
