@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.4.9 (2026-12-29)
+
+Fast mass test: a one-time 4 am heating pulse (Learning card) shows how much heat the air and furniture take before the walls catch up. Unit put back as it was at 4:58.
+
 ## 2.4.8 (2026-12-29)
 
 Learning: hours where the compressor ran only a few minutes (up to 150 Wh) now count as cool-down hours for the thermal mass, with their small bit of heat subtracted, so the edges of quiet holds and Learning nights are no longer thrown away.
