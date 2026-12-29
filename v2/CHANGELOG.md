@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.4.8 (2026-12-29)
+
+Learning: hours where the compressor ran only a few minutes (up to 150 Wh) now count as cool-down hours for the thermal mass, with their small bit of heat subtracted, so the edges of quiet holds and Learning nights are no longer thrown away.
+
 ## 2.4.7 (2026-12-29)
 
 Learning card: shows at once when the page opens, from the last log this phone loaded, then updates from the bridge a few seconds later.

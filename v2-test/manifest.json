@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.4.7",
+  "version": "2.4.8",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.4.7.factory.bin",
+          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.4.8.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.4.7.ota.bin",
-        "md5": "47259a92fd77092b85f751107088d337",
-        "summary": "Learning card: shows at once when the page opens, from the last log this phone loaded, then updates from the bridge a few seconds later.",
+        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.4.8.ota.bin",
+        "md5": "f9a9afcf82fe9c8a55093598d9b6718b",
+        "summary": "Learning: hours where the compressor ran only a few minutes (up to 150 Wh) now count as cool-down hours for the thermal mass, with their small bit of heat subtracted, so the edges of quiet holds and Learning nights are no longer thrown away.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }
