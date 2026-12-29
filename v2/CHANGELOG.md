@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.4.7 (2026-12-29)
+
+Learning card: shows at once when the page opens, from the last log this phone loaded, then updates from the bridge a few seconds later.
+
 ## 2.4.6 (2026-12-28)
 
 Heat loss: the bridge now works out the heat delivered every 10 seconds, at that moment's power, so hours where the unit sped up or slowed down (boosts, warm-ups) are no longer overstated. Hours logged before this update keep the hourly estimate. The CSV says which way each hour was worked out.
