@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.4.10 (2026-12-30)
+
+Heat loss: the line goes through zero while the outdoor range is narrow (a windy day no longer skews it), so the card shows a steady figure.
+
 ## 2.4.9 (2026-12-29)
 
 Fast mass test: a one-time 4 am heating pulse (Learning card) shows how much heat the air and furniture take before the walls catch up. Unit put back as it was at 4:58.

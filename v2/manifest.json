@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.4.9",
+  "version": "2.4.10",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "frosty-v2-2.4.9.factory.bin",
+          "path": "frosty-v2-2.4.10.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "frosty-v2-2.4.9.ota.bin",
-        "md5": "4ea7bb9c602a81a2920c3f1c2d6395e0",
-        "summary": "Fast mass test: a one-time 4 am heating pulse (Learning card) shows how much heat the air and furniture take before the walls catch up. Unit put back as it was at 4:58.",
+        "path": "frosty-v2-2.4.10.ota.bin",
+        "md5": "2565a550e4639adf1094047054871ee2",
+        "summary": "Heat loss: the line goes through zero while the outdoor range is narrow (a windy day no longer skews it), so the card shows a steady figure.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }
