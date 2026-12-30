@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.4.11 (2026-12-30)
+
+Fast mass: the fit now allows for the few minutes the unit's heat takes to reach the room (first test: 1.5 kWh per °C, heat arriving after about 4 min).
+
 ## 2.4.10 (2026-12-30)
 
 Heat loss: the line goes through zero while the outdoor range is narrow (a windy day no longer skews it), so the card shows a steady figure.

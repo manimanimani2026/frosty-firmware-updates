@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.4.10",
+  "version": "2.4.11",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.4.10.factory.bin",
+          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.4.11.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.4.10.ota.bin",
-        "md5": "2565a550e4639adf1094047054871ee2",
-        "summary": "Heat loss: the line goes through zero while the outdoor range is narrow (a windy day no longer skews it), so the card shows a steady figure.",
+        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.4.11.ota.bin",
+        "md5": "878b070119868b6093912f50f2d73e60",
+        "summary": "Fast mass: the fit now allows for the few minutes the unit's heat takes to reach the room (first test: 1.5 kWh per \u00b0C, heat arriving after about 4 min).",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }
