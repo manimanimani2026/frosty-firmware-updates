@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.4.12 (2026-12-30)
+
+Learning card: shows only your chosen units (°C in watts and kWh, °F in BTU), and says what each figure's hours are.
+
 ## 2.4.11 (2026-12-30)
 
 Fast mass: the fit now allows for the few minutes the unit's heat takes to reach the room (first test: 1.5 kWh per °C, heat arriving after about 4 min).
