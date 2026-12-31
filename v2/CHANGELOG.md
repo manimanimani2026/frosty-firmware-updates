@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.5.0 (2026-12-31)
+
+Heat pump model: choose your unit in Settings (MRCOOL DIY 9k–36k, 4th and 5th gen) so heat loss and thermal mass use its own figures, from NEEP. Your room now says the coldest outside your heat pump can hold 20 °C, the heat and electricity it takes to warm the room 1°, and how much of the room's heat sits in the air and furniture. The capacity chart is back. With "Not listed", Your room shows only what doesn't depend on the model.
+
 ## 2.4.14 (2026-12-31)
 
 Learning card: "Your room" shows as soon as the numbers are in, even before the last night of learning.
