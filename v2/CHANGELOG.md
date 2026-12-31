@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.4.13 (2026-12-31)
+
+Learning card made simple: one Start button (it also runs the 4 am test), a progress bar while it learns, then "Your room" with a headline, one chart and three numbers. The charts, the test and the data are under Details and data. Tabs: the bottom bar keeps its labels on short tabs like Comfort.
+
 ## 2.4.12 (2026-12-30)
 
 Learning card: shows only your chosen units (°C in watts and kWh, °F in BTU), and says what each figure's hours are.
