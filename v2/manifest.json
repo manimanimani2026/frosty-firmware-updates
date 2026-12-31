@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.4.13",
+  "version": "2.4.14",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "frosty-v2-2.4.13.factory.bin",
+          "path": "frosty-v2-2.4.14.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "frosty-v2-2.4.13.ota.bin",
-        "md5": "584244616d4a5b0538efefc583c3146b",
-        "summary": "Learning card made simple: one Start button (it also runs the 4 am test), a progress bar while it learns, then \"Your room\" with a headline, one chart and three numbers. The charts, the test and the data are under Details and data. Tabs: the bottom bar keeps its labels on short tabs like Comfort.",
+        "path": "frosty-v2-2.4.14.ota.bin",
+        "md5": "c9f776ec4000dad92d8750cf25a95595",
+        "summary": "Learning card: \"Your room\" shows as soon as the numbers are in, even before the last night of learning.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }

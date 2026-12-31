@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.4.14 (2026-12-31)
+
+Learning card: "Your room" shows as soon as the numbers are in, even before the last night of learning.
+
 ## 2.4.13 (2026-12-31)
 
 Learning card made simple: one Start button (it also runs the 4 am test), a progress bar while it learns, then "Your room" with a headline, one chart and three numbers. The charts, the test and the data are under Details and data. Tabs: the bottom bar keeps its labels on short tabs like Comfort.
