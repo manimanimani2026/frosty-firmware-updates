@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.5.0.factory.bin",
+          "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.6.0.factory.bin",
           "offset": 0
         }
       ],
@@ -19,9 +19,9 @@
         "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
       },
       "ota": {
-        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.5.0.ota.bin",
-        "md5": "219e6f83d969102d140eb62856bfcfb5",
-        "summary": "Heat pump model: choose your unit in Settings (MRCOOL DIY 9k\u201336k, 4th and 5th gen) so heat loss and thermal mass use its own figures, from NEEP. Your room now says the coldest outside your heat pump can hold 20 \u00b0C, the heat and electricity it takes to warm the room 1\u00b0, and how much of the room's heat sits in the air and furniture. The capacity chart is back. With \"Not listed\", Your room shows only what doesn't depend on the model.",
+        "path": "https://manimanimani2026.github.io/frosty-firmware-updates/v2/frosty-v2-2.6.0.ota.bin",
+        "md5": "2d9c2179b83ef91d88f0e5d98415d7c3",
+        "summary": "Learning gets its own tab: Run 4 am test again, Stop learning and Learn again at the top, the 4 am test as part of learning, and all graphs at the bottom. Active clean moves to Settings under Unit care. The app calls the hardware Frosty instead of the bridge.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }
