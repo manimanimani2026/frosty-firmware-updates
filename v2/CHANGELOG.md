@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.6.2 (2027-01-02)
+
+Security: Frosty now refuses requests from other websites, and its setup network no longer opens by itself when Wi-Fi drops. To set up Wi-Fi again, hold the top button for 3 seconds (the light pulses blue).
+
 ## 2.6.1 (2027-01-02)
 
 Security: Frosty now refuses requests from other websites, so a web page open on a phone on your Wi-Fi can't control it or read its settings. The unused ESPHome connection (port 6053) is closed.

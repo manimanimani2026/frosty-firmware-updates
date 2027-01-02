@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.6.1",
+  "version": "2.6.2",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,20 +8,20 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "frosty-v2-2.6.1.factory.bin",
+          "path": "frosty-v2-2.6.2.factory.bin",
           "offset": 0
         }
       ],
       "rescue": {
-        "path": "frosty-v2-rescue-2.6.1.bin",
-        "sha256": "b9ffefc24f6d173c27570dbce1a3d1d22c2830b33e789310ea9f8e5a47319ad3",
+        "path": "frosty-v2-rescue-2.6.2.bin",
+        "sha256": "d11d53ae355c0e32b16ddc48bb8eb3a79b8566c271c744398c250b9e5caf2acb",
         "size": 987136,
-        "inputs": "8e965baa3c9732b46c393df146988e317a5678591a692b64b13d8e57a6304d9c"
+        "inputs": "359538d29a6daca4cbd2a7728f8a7a2f4a5cd48d31300344bad86758ddf7f873"
       },
       "ota": {
-        "path": "frosty-v2-2.6.1.ota.bin",
-        "md5": "817af4cc0ae4db81a9d10860a2e6e52b",
-        "summary": "Security: Frosty now refuses requests from other websites, so a web page open on a phone on your Wi-Fi can't control it or read its settings. The unused ESPHome connection (port 6053) is closed.",
+        "path": "frosty-v2-2.6.2.ota.bin",
+        "md5": "8a6e76df3bb4e0852c24acdd43a05f07",
+        "summary": "Security: Frosty now refuses requests from other websites, and its setup network no longer opens by itself when Wi-Fi drops. To set up Wi-Fi again, hold the top button for 3 seconds (the light pulses blue).",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }
