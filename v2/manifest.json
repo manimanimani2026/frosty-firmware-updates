@@ -1,6 +1,6 @@
 {
   "name": "Frosty V2",
-  "version": "2.6.0",
+  "version": "2.6.1",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,20 +8,20 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "frosty-v2-2.6.0.factory.bin",
+          "path": "frosty-v2-2.6.1.factory.bin",
           "offset": 0
         }
       ],
       "rescue": {
-        "path": "frosty-v2-rescue-2.1.4.bin",
-        "sha256": "45f12515f7b6eeceaef2128c446b4d1eafd79532d0601673c8ddec5d241bcada",
+        "path": "frosty-v2-rescue-2.6.1.bin",
+        "sha256": "b9ffefc24f6d173c27570dbce1a3d1d22c2830b33e789310ea9f8e5a47319ad3",
         "size": 987136,
-        "inputs": "296715dd21964381e2531b405c1bf96e9f6d3320197822460d7290bc4e210082"
+        "inputs": "8e965baa3c9732b46c393df146988e317a5678591a692b64b13d8e57a6304d9c"
       },
       "ota": {
-        "path": "frosty-v2-2.6.0.ota.bin",
-        "md5": "2d9c2179b83ef91d88f0e5d98415d7c3",
-        "summary": "Learning gets its own tab: Run 4 am test again, Stop learning and Learn again at the top, the 4 am test as part of learning, and all graphs at the bottom. Active clean moves to Settings under Unit care. The app calls the hardware Frosty instead of the bridge.",
+        "path": "frosty-v2-2.6.1.ota.bin",
+        "md5": "817af4cc0ae4db81a9d10860a2e6e52b",
+        "summary": "Security: Frosty now refuses requests from other websites, so a web page open on a phone on your Wi-Fi can't control it or read its settings. The unused ESPHome connection (port 6053) is closed.",
         "release_url": "https://github.com/manimanimani2026/frosty-firmware-updates/blob/main/v2/CHANGELOG.md"
       }
     }

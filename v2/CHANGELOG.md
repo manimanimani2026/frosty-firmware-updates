@@ -1,5 +1,9 @@
 # Frosty V2 releases
 
+## 2.6.1 (2027-01-02)
+
+Security: Frosty now refuses requests from other websites, so a web page open on a phone on your Wi-Fi can't control it or read its settings. The unused ESPHome connection (port 6053) is closed.
+
 ## 2.6.0 (2027-01-01)
 
 Learning gets its own tab: Run 4 am test again, Stop learning and Learn again at the top, the 4 am test as part of learning, and all graphs at the bottom. Active clean moves to Settings under Unit care. The app calls the hardware Frosty instead of the bridge.
